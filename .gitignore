@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+
+# Real secrets should not be committed in a production repo.
+# Kept here for local dev convenience; rotate before any real deployment.
+# .env
